@@ -1,0 +1,15 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "incremental": true,
+    "tsBuildInfoFile": "/tmp/task8-mods.tsbuildinfo",
+    "noEmit": true
+  },
+  "include": [
+    "next-env.d.ts",
+    "components/modules/workflow-automation.tsx",
+    "components/modules/workflow-visual-editor.tsx",
+    "components/modules/api.tsx"
+  ],
+  "exclude": ["node_modules"]
+}

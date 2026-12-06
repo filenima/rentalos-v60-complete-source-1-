@@ -1,0 +1,26 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "incremental": true,
+    "tsBuildInfoFile": "/tmp/task8-admin.tsbuildinfo",
+    "noEmit": true
+  },
+  "include": [
+    "next-env.d.ts",
+    "components/views/superadmin/dashboard-tab.tsx",
+    "components/views/superadmin/action-center.tsx",
+    "components/views/superadmin/admin-alerts.tsx",
+    "components/views/superadmin/blog-scheduler-panel.tsx",
+    "components/views/superadmin/blog-editor-tab.tsx",
+    "components/views/superadmin/page-versions-history.tsx",
+    "components/views/superadmin/seo-content-engine-panel.tsx",
+    "components/views/superadmin/tab-states.tsx",
+    "components/views/superadmin/reviews-tab.tsx",
+    "components/views/superadmin/leads-inbox-tab.tsx",
+    "app/api/workflows/test/route.ts",
+    "app/api/webhooks/test/route.ts",
+    "app/api/platform/action-center/route.ts",
+    "lib/price-webhooks.ts"
+  ],
+  "exclude": ["node_modules"]
+}

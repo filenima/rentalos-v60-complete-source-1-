@@ -1,0 +1,21 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "incremental": true,
+    "tsBuildInfoFile": "/tmp/rental-scope.tsbuildinfo"
+  },
+  "include": [
+    "next-env.d.ts",
+    "components/modules/rental-equipment.tsx",
+    "components/modules/rental-reservations.tsx",
+    "components/modules/rental-contracts.tsx",
+    "components/modules/rental-delivery.tsx",
+    "components/modules/rental-maintenance.tsx",
+    "components/modules/rental-asset-roi.tsx",
+    "components/modules/rental-branches.tsx",
+    "lib/rental-format.ts",
+    "app/api/rental/**/*.ts",
+    ".next/dev/types/**/*.ts"
+  ],
+  "exclude": ["node_modules"]
+}

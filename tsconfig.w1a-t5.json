@@ -1,0 +1,6 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": { "incremental": false },
+  "include": ["next-env.d.ts", "components/trial-banner.tsx", "components/onboarding-joyride.tsx"],
+  "exclude": ["node_modules"]
+}

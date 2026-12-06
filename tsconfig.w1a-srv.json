@@ -1,0 +1,15 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "incremental": true,
+    "tsBuildInfoFile": "/tmp/w1a-srv.tsbuildinfo"
+  },
+  "include": [
+    "next-env.d.ts",
+    "app/api/dashboard/route.ts",
+    "app/api/onboarding/progress/route.ts",
+    "lib/demo-seed.ts",
+    ".next/dev/types/**/*.ts"
+  ],
+  "exclude": ["node_modules"]
+}

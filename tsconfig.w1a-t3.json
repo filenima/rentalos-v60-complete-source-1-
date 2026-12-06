@@ -1,0 +1,21 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": { "incremental": false },
+  "include": [
+    "next-env.d.ts",
+    "app/page.tsx",
+    "app/loading.tsx",
+    "app/auth/page.tsx",
+    "app/ofogh-plus/page.tsx",
+    "components/landing-v8/navbar.tsx",
+    "components/landing-v8/hero-mockup.tsx",
+    "components/landing-v8/hero-glass-cards.tsx",
+    "components/landing-v5/excel-vs.tsx",
+    "components/landing-v5/newsletter-form.tsx",
+    "components/landing-cinematic-loader.tsx",
+    "components/auth-gate.tsx",
+    "components/auth-gate-shell.tsx",
+    "components/auth/instant-trial-gate.tsx"
+  ],
+  "exclude": ["node_modules"]
+}

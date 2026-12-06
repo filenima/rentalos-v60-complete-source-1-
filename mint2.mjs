@@ -1,0 +1,10 @@
+import { PrismaClient } from "@prisma/client";
+import crypto from "crypto";
+const db = new PrismaClient();
+const admin = await db.superAdmin.findFirst({ where: { isActive: true } });
+const secret = process.env.JWT_SECRET || "dev-only-ephemeral-secret-change-me";
+const header = Buffer.from(JSON.stringify({ alg: "HS256", typ: "JWT" })).toString("base64url");
+const body = Buffer.from(JSON.stringify({ id: admin.id, type: "superadmin", iat: Date.now() })).toString("base64url");
+const sig = crypto.createHmac("sha256", secret).update(`${header}.${body}`).digest("base64url");
+console.log(`${header}.${body}.${sig}`);
+await db.$disconnect();

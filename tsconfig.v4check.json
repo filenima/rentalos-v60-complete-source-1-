@@ -1,0 +1,43 @@
+{
+  "extends": "/home/z/my-project/tsconfig.json",
+  "compilerOptions": {
+    "incremental": true,
+    "tsBuildInfoFile": "/tmp/v4check.tsbuildinfo"
+  },
+  "include": [
+    "app/api/portal/**/*.ts",
+    "app/api/user/**/*.ts",
+    "app/api/trial/**/*.ts",
+    "app/api/auth/**/*.ts",
+    "app/api/platform/login/**/*.ts",
+    "app/api/platform/users/**/*.ts",
+    "app/api/platform/audit/**/*.ts",
+    "app/api/platform/ads/**/*.ts",
+    "app/api/files/**/*.ts",
+    "app/rss.xml/**/*.ts",
+    "lib/auth.ts",
+    "lib/auth-fetch.ts",
+    "lib/ai-provider.ts",
+    "lib/seo/article-generator.ts",
+    "components/views/account-view.tsx",
+    "components/app-shell.tsx",
+    "components/views/landing-dynamic.tsx",
+    "components/google-reviews-badge-client.tsx",
+    "components/views/superadmin-panel.tsx",
+    "app/blog/[slug]/page.tsx",
+    "app/api/platform/blog/ai-generate/route.ts",
+    "app/api/newsletter/subscribe/route.ts",
+    "app/api/og/route.ts",
+    "hooks/use-realtime.ts",
+    "app/pricing/page.tsx",
+    "app/blog/page.tsx",
+    "app/cities/[city]/page.tsx",
+    "app/industries/[slug]/page.tsx",
+    "app/compare/[competitor]/page.tsx",
+    "components/seo/structured-data.tsx",
+    "lib/seo.ts"
+  ],
+  "exclude": [
+    "node_modules"
+  ]
+}
